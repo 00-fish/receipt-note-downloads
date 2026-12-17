@@ -25,6 +25,12 @@ Get the latest version from the [Receipt Note Releases page](https://github.com/
 
 Choose the installer for your operating system on the Releases page. New versions may be added over time.
 
+## Installation help
+
+- **macOS security message:** If macOS says it cannot verify the app or that it is from an unidentified developer, first make sure you downloaded Receipt Note from the official Releases page above. Try opening it once, then go to **System Settings → Privacy & Security**, scroll to **Security**, and click **Open Anyway** next to Receipt Note. Confirm by clicking **Open**. See [Apple’s instructions](https://support.apple.com/en-us/102445).
+- **Windows SmartScreen message:** If Windows shows **“Windows protected your PC”**, make sure the installer came from the official Releases page. If you trust that download, choose **More info → Run anyway**. If Windows asks whether to allow the installer to make changes, check that the app is Receipt Note, then choose **Yes**. See [Microsoft’s SmartScreen information](https://learn.microsoft.com/windows/apps/package-and-deploy/smartscreen-reputation).
+- **If you see a virus or malware warning:** Do not bypass it. Stop the installation and contact us through [GitHub Issues](https://github.com/00-fish/receipt-note-downloads/issues).
+
 ## Support
 
 For download, installation, or app questions, [open an issue](https://github.com/00-fish/receipt-note-downloads/issues).
