@@ -9,6 +9,7 @@ A tiny retro receipt printer for your desktop. Type a thought, print it as a pap
 - **Organize your notes:** Collect receipts into a stack, archive notes for later, restore them when needed, or remove notes you no longer need.
 - **Make it yours:** Choose a printer body color, receipt paper color, typeface, text size, and receipt width. Add a decorative sticker or tape accent.
 - **Choose receipt details:** Show or hide the date and time or barcode. Format entries as checklists, bullets, dashes, or numbered lists.
+- **Choose your language:** Use the interface in English, Simplified Chinese, Traditional Chinese, or Japanese.
 - **Set the mood:** Turn printer and receipt interaction sounds on or off.
 
 ## The look and feel
